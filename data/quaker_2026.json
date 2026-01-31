@@ -1,0 +1,36 @@
+{
+  "project": "桂格康研家 2026",
+  "last_update": "2026-01-31",
+  "products": [
+    {
+      "name": "野生魚油",
+      "one_message": "「85% 極致純淨，世界級金獎權威」",
+      "copywriting": {
+        "headline": "別讓低濃度魚油佔據你的空間",
+        "sub_headline": "85% TG 型 Omega-3，真正純淨",
+        "cta": "世界金獎品質｜限時買一送一",
+        "promo": "新春限時 5 折起"
+      },
+      "visual": {
+        "colors": ["#003366", "#FFD700", "#FFFFFF"],
+        "kv_focus": "魚油膠囊懸浮於深海光影中，對比金色標籤",
+        "season_alert": "CNY 檔期：建議加入流金元素與紅色漸層邊框"
+      }
+    },
+    {
+      "name": "消化菌粉",
+      "one_message": "「上分解下補菌，美食無後顧之憂」",
+      "copywriting": {
+        "headline": "大魚大肉後，肚子不再鬧脾氣",
+        "sub_headline": "19種酵素 + 200億專利菌",
+        "cta": "立即體驗順暢感",
+        "promo": "全系列 75 折"
+      },
+      "visual": {
+        "colors": ["#4CAF50", "#E8F5E9", "#FF9800"],
+        "kv_focus": "繽紛美食背景對比清爽的產品包裝",
+        "season_alert": "連假聚餐檔期：視覺強調「解除油膩感」"
+      }
+    }
+  ]
+}
